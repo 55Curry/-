@@ -9,6 +9,19 @@ body {
   justify-content: center;
 }
 
+h1 {
+  font-size: 30px;
+  font-weight: 500;
+
+  margin-bottom: 16px;
+}
+
+li {
+  margin-bottom: 10px;
+
+  padding-left: 15px;
+}
+
 .container {
   width: 500px;
   background-color: white;
@@ -19,6 +32,81 @@ body {
 .image {
   width: 100%;
   border-radius: 8px;
-  margin-bottom: 24px;
+  margin-bottom: 0px;
   font-weight: 400;
+}
+
+.description {
+  font-size: 13px;
+  font-family: "Outfit", sans-serif;
+  color: hsl(30, 10%, 34%);
+
+  margin-bottom: 30px;
+}
+
+.prep-time {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: hsl(332, 51%, 32%);
+
+  margin-left: 25px;
+  margin-bottom: 10px;
+}
+
+.prep-time-list li::marker {
+  color: hsl(332, 51%, 32%);
+  font-size: 10px;
+}
+
+.list li::marker {
+  color: hsl(14, 45%, 36%);
+  font-size: 10px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+
+  color: hsl(14, 45%, 36%);
+
+  margin-bottom: 16px;
+}
+
+.list {
+  padding-left: 20px;
+}
+
+ol li::marker {
+  color: hsl(14, 45%, 36%);
+  font-size: 10px;
+}
+
+.nutrition-table {
+  width: 100%;
+  border-collapse: collapse;
+
+  display: table;
+  margin-left: 22px;
+}
+
+.nutrition-table tr {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.nutrition-table td {
+  padding: 12px 0;
+}
+
+.nutrition {
+  font-family: "Outfit", sans-serif;
+  font-size: 13px;
+  color: hsl(30, 10%, 34%);
+}
+
+.content {
+  font-family: "Outfit", sans-serif;
+  font-size: 14px;
+  color: hsl(14, 45%, 36%);
+  font-weight: 700;
 }
